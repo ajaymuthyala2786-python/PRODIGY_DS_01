@@ -1,0 +1,13 @@
+Employee_ID,Department,Role,Gender,Age,Salary,Years_of_Experience
+E101,Engineering,Backend Developer,Male,28,95000,4
+E102,Design,UI/UX Designer,Female,26,82000,3
+E103,Engineering,Frontend Developer,Male,31,105000,7
+E104,Product,Product Manager,Female,34,120000,9
+E105,Engineering,C Programmer,Male,24,78000,1
+E106,Engineering,Backend Developer,Female,29,98000,5
+E107,Design,UI/UX Designer,Male,27,84000,4
+E108,Product,Project Manager,Female,38,135000,12
+E109,Engineering,Frontend Developer,Female,25,85000,2
+E110,Engineering,C Programmer,Male,33,110000,8
+E111,Design,UI/UX Designer,Female,30,91000,6
+E112,Engineering,Frontend Developer,Male,28,93000,4
